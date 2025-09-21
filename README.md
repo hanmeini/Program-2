@@ -14,9 +14,10 @@ A powerful CLI tool written in Go that intelligently analyzes character frequenc
 ### Advanced Statistics
 - **Individual File Analysis**: Detailed character frequency for each file
 - **Global Statistics**: Combined analysis across all processed files
-- **Top Character Ranking**: Shows most frequent characters with percentages
-- **Comprehensive Reporting**: Total character counts, unique character counts, and frequency tables
-- **Beautiful Console Output**: Formatted tables with emojis and clear visual hierarchy
+- **Complete Character Listing**: Shows all characters with their frequencies
+- **Alphabetical Sorting**: Characters sorted by numbers, uppercase letters, then lowercase letters
+- **Simple Format**: Clean "Character: Count" format for easy reading
+- **Comprehensive Reporting**: Total character counts, unique character counts, and complete frequency lists
 
 ### Error Handling & Robustness
 - **Graceful Error Handling**: Continues processing even if some files fail
@@ -89,21 +90,19 @@ go run main.go input/ input/kalimat_pendek.txt
 📊 Total karakter: 25
 🔢 Jumlah karakter unik: 12
 
-🏆 Top 10 karakter paling sering:
-┌─────────────┬──────────┬─────────────┐
-│ Karakter    │ Frekuensi│ Persentase  │
-├─────────────┼──────────┼─────────────┤
-│ SPACE       │        4 │      16.00% │
-│ a           │        3 │      12.00% │
-│ n           │        3 │      12.00% │
-│ d           │        2 │       8.00% │
-│ e           │        2 │       8.00% │
-│ i           │        2 │       8.00% │
-│ l           │        2 │       8.00% │
-│ m           │        2 │       8.00% │
-│ t           │        2 │       8.00% │
-│ k           │        1 │       4.00% │
-└─────────────┴──────────┴─────────────┘
+📈 Frekuensi karakter:
+0: 1
+1: 2
+A: 1
+B: 1
+SPACE: 4
+a: 3
+d: 2
+e: 2
+i: 2
+l: 2
+m: 2
+n: 3
 ```
 
 ### Global Statistics
@@ -114,22 +113,40 @@ go run main.go input/ input/kalimat_pendek.txt
 📊 Total karakter: 1,247
 🔢 Total karakter unik: 45
 
-📈 Frekuensi semua karakter:
-┌─────────────┬──────────┬─────────────┐
-│ Karakter    │ Frekuensi│ Persentase  │
-├─────────────┼──────────┼─────────────┤
-│ SPACE       │      156 │      12.51% │
-│ e           │       89 │       7.14% │
-│ t           │       78 │       6.25% │
-│ a           │       76 │       6.09% │
-│ o           │       65 │       5.21% │
-│ n           │       64 │       5.13% │
-│ i           │       58 │       4.65% │
-│ s           │       55 │       4.41% │
-│ r           │       52 │       4.17% │
-│ l           │       48 │       3.85% │
-│ ...         │      ... │        ...  │
-└─────────────┴──────────┴─────────────┘
+📈 Frekuensi karakter:
+0: 15
+1: 23
+2: 18
+A: 45
+B: 12
+C: 8
+SPACE: 156
+a: 76
+b: 34
+c: 28
+d: 42
+e: 89
+f: 15
+g: 12
+h: 25
+i: 58
+j: 3
+k: 8
+l: 48
+m: 22
+n: 64
+o: 65
+p: 18
+q: 2
+r: 52
+s: 55
+t: 78
+u: 25
+v: 8
+w: 12
+x: 3
+y: 15
+z: 2
 ```
 
 ## 🔨 Building the Program
