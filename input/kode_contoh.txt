@@ -1,0 +1,9 @@
+package main
+
+import "fmt"
+
+func main() {
+    // This is a comment.
+    message := "Hello, World! The year is 2025."
+    fmt.Println(message)
+}

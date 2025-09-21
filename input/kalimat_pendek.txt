@@ -1,0 +1,2 @@
+Hello World! Ini file pertama.
+Go (Golang) 123.
